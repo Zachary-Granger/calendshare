@@ -17,12 +17,6 @@ export default function Countdown() {
     }, [targetTime])
 
     const days = Math.floor(remainingSeconds / 86400)
-    const hours = Math.floor((remainingSeconds % 86400) / 3600)
-    const minutes = Math.floor((remainingSeconds % 3600) / 60)
-    const seconds = remainingSeconds % 60
-    const time = [hours, minutes, seconds]
-        .map((part) => String(part).padStart(2, '0'))
-        .join(':')
 
     return (
         <div className={classes.parent}>
